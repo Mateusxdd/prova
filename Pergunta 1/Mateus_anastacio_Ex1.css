@@ -1,0 +1,20 @@
+/* Calculadora de impostos */
+#Main{
+    flex:1;
+}
+.perguntas{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.perguntas input{
+    height: 20px;
+    width: 40%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.perguntas button{
+    height: 30px;
+    width: 40%;
+    border-radius: 5px;
+}
